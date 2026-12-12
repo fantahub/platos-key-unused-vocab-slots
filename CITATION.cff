@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this corrected technical report when reusing the data or checker."
+type: dataset
+title: "Translating remapped symbols in Qwen3"
+authors:
+  - family-names: "Latrous"
+    given-names: "Adam"
+    orcid: "https://orcid.org/0009-0000-0051-1220"
+date-released: "2026-12-12"
+version: "2.0.0"
+license: "CC-BY-4.0"
+keywords:
+  - "ordered translation"
+  - "representation transfer"
+  - "language model evaluation"
+  - "vocabulary adaptation"
+preferred-citation:
+  type: report
+  title: "Translating remapped symbols in Qwen3"
+  authors:
+    - family-names: "Latrous"
+      given-names: "Adam"
+      orcid: "https://orcid.org/0009-0000-0051-1220"
+  year: 2026
+  version: "2.0.0"
